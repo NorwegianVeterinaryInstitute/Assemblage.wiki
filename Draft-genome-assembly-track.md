@@ -12,22 +12,22 @@ nextflow run Assemblage/main.nf --track draft --input samplesheet.csv --genome_s
 # Parameters
 <pre>
 <b>Input and output</b>
-<b>--input</b>:              Input csv file
-<b>--out_dir</b>:            Output directory name
+<b>--input</b>:                      Input csv file
+<b>--out_dir</b>:                    Output directory name
 
 <b>Tool-specific parameters</b>
-<b>--phred_score</b>:
-<b>--error_rate</b>:
-<b>--minlength</b>:
-<b>--kraken_db</b>:
-<b>--output_trimmed_reads</b>:
-<b>--output_kraken_reports</b>:
-<b>--genome_size</b>:
-<b>--coverage</b>:
-<b>--output_subsampled_reads</b>:
-<b>--unicycler_mode</b>:
-<b>--min_contig_len</b>:
-<b>--depth_filter</b>:
-<b>--output_bam</b>:
-<b>--output_coverage_reports</b>:
+<b>--phred_score</b>:                Minimum phred score value for trimming, default: 15
+<b>--error_rate</b>:                 Maximum allowed error rate, default: 0.1
+<b>--minlength</b>:                  Minimum read length after trimming, default: 20
+<b>--kraken_db</b>:                  Path to a kraken2 database directory, mandatory option
+<b>--output_trimmed_reads</b>:       Use to output the trimmed reads in the output directory
+<b>--output_kraken_reports</b>:      Use to output the kraken2 reports
+<b>--genome_size</b>:                Estimated genome size of the organism, used to calculate relative coverage
+<b>--coverage</b>:                   Target coverage for the subsampling
+<b>--output_subsampled_reads</b>:    Use to output the subsampled reads
+<b>--unicycler_mode</b>:             Specify the mode used in Unicycler, default: normal
+<b>--min_contig_len</b>:             Minimum contig length in Unicycler, default: 500
+<b>--depth_filter</b>:               Depth filter used in Unicycler, default: 0.25
+<b>--output_bam</b>:                 Use to output BAM files from mapping
+<b>--output_coverage_reports</b>:    Use to output coverage reports
 </pre>
