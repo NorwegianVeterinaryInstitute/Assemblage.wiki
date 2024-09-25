@@ -10,4 +10,24 @@ nextflow run Assemblage/main.nf --track draft --input samplesheet.csv --genome_s
 ```
 
 # Parameters
-Blabla
+<pre>
+<b>Input and output</b>
+<b>--input</b>:              Input csv file
+<b>--out_dir</b>:            Output directory name
+
+<b>Tool-specific parameters</b>
+<b>--phred_score</b>:
+<b>--error_rate</b>:
+<b>--minlength</b>:
+<b>--kraken_db</b>:
+<b>--output_trimmed_reads</b>:
+<b>--output_kraken_reports</b>:
+<b>--genome_size</b>:
+<b>--coverage</b>:
+<b>--output_subsampled_reads</b>:
+<b>--unicycler_mode</b>:
+<b>--min_contig_len</b>:
+<b>--depth_filter</b>:
+<b>--output_bam</b>:
+<b>--output_coverage_reports</b>:
+</pre>
