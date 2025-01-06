@@ -6,7 +6,7 @@ The nextflow config file, specified with the `-c` option, can be found here:
 
 The kraken2 database can be found here:
 
-`/cluster/projects/nn9305k/minikraken2_v2_8GB_201904_UPDATE`
+`/cluster/projects/nn9305k/db_flatfiles/minikraken2_v2_8GB_201904_UPDATE`
 
 
 ## Profiles
