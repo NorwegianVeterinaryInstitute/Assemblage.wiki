@@ -39,7 +39,7 @@ Rscript Assemblage/bin/generate_input.R illumina /path/to/read/data _R..fastq.gz
 This will generate the following `samplesheet.csv` in your current directory:
 
 ```
-sample,R1,R2
+id,R1,R2
 sample1,/path/to/read/data/sample1_R1.fastq.gz,/path/to/read/data/sample1_R2.fastq.gz
 sample2,/path/to/read/data/sample2_R1.fastq.gz,/path/to/read/data/sample2_R2.fastq.gz
 ```
