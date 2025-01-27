@@ -26,15 +26,15 @@ Given the reads:
 ```
 dir1
 |
- -sample1_R1.fastq.gz
- -sample1_R2.fastq.gz
- -sample2_R1.fastq.gz
- -sample2_R2.fastq.gz
+|-sample1_R1.fastq.gz
+|-sample1_R2.fastq.gz
+|-sample2_R1.fastq.gz
+|-sample2_R2.fastq.gz
 
 dir2
 |
- -sample1.fastq.gz
- -sample2.fastq.gz
+|-sample1.fastq.gz
+|-sample2.fastq.gz
 ...
 ```
 
