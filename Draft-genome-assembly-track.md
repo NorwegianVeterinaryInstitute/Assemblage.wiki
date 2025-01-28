@@ -68,11 +68,11 @@ nextflow run Assemblage/main.nf --track draft --input samplesheet.csv --genome_s
 <b>--unicycler_mode</b>:             Specify the mode used in Unicycler, default: normal
 <b>--min_contig_len</b>:             Minimum contig length in Unicycler, default: 500
 <b>--depth_filter</b>:               Depth filter used in Unicycler, default: 0.25
-<b>--output_bam</b>:                 Use to output BAM files from mapping
 
 <b>Optional output parameters</b>
 <b>--output_trimmed_reads</b>:       Use to output the trimmed reads in the output directory
 <b>--output_kraken_reports</b>:      Use to output the kraken2 reports
 <b>--output_subsampled_reads</b>:    Use to output the subsampled reads
+<b>--output_bam</b>:                 Use to output BAM files from mapping
 <b>--output_coverage_reports</b>:    Use to output coverage reports
 </pre>
