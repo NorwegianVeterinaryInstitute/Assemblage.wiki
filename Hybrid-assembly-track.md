@@ -70,4 +70,8 @@ nextflow run Assemblage/main.nf --track hybrid--input samplesheet.csv --out_dir 
 <b>--unicycler_mode</b>:             Specify the mode used in Unicycler, default: normal
 <b>--min_contig_len</b>:             Minimum contig length in Unicycler, default: 500
 <b>--depth_filter</b>:               Depth filter used in Unicycler, default: 0.25
+
+<b>Optional output parameters</b>
+<b>--output_trimmed_reads</b>:       Use to output the trimmed reads in the output directory
+<b>--output_kraken_reports</b>:      Use to output the kraken2 reports
 </pre>
