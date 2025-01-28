@@ -65,4 +65,8 @@ nextflow run Assemblage/main.nf --track hybrid--input samplesheet.csv --out_dir 
 <b>Input and output</b>
 <b>--input</b>:                      Input csv file
 <b>--out_dir</b>:                    Output directory name
+
+<b>--unicycler_mode</b>:             Specify the mode used in Unicycler, default: normal
+<b>--min_contig_len</b>:             Minimum contig length in Unicycler, default: 500
+<b>--depth_filter</b>:               Depth filter used in Unicycler, default: 0.25
 </pre>
