@@ -66,6 +66,11 @@ nextflow run Assemblage/main.nf --track hybrid--input samplesheet.csv --out_dir 
 <b>--input</b>:                      Input csv file
 <b>--out_dir</b>:                    Output directory name
 
+<b>Downsampling and contamination check</b>
+<b>--kraken_db</b>:                  Path to a kraken2 database directory, mandatory option
+<b>--genome_size</b>:                Estimated genome size of the organism, used to calculate relative coverage
+<b>--coverage</b>:                   Target coverage for the subsampling
+
 <b>Assembly</b>
 <b>--unicycler_mode</b>:             Specify the mode used in Unicycler, default: normal
 <b>--min_contig_len</b>:             Minimum contig length in Unicycler, default: 500
