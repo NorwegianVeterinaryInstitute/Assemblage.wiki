@@ -57,7 +57,7 @@ sample2,/path/to/dir1/sample2_R1.fastq.gz,/path/to/dir1/sample2_R2.fastq.gz,/pat
 The pipeline is executed by referring to the `main.nf` file in the `Assemblage` directory. 
 
 ```
-nextflow run Assemblage/main.nf --track hybrid--input samplesheet.csv --out_dir assemblage -profile apptainer -work-dir $USERWORK/assemblage -c path_to_config
+nextflow run Assemblage/main.nf --track hybrid--input samplesheet.csv --out_dir assemblage --kraken_db path_to_kraken_db --genome_size 5m --coverage 100 -profile apptainer -work-dir $USERWORK/assemblage -c path_to_config
 ```
 
 # Parameters
