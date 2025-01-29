@@ -64,7 +64,7 @@ nextflow run Assemblage/main.nf --track draft --input samplesheet.csv --genome_s
 <b>--minlength</b>:                  Minimum read length after trimming, default: 20
 <b>--kraken_db</b>:                  Path to a kraken2 database directory, mandatory option
 <b>--genome_size</b>:                Estimated genome size of the organism, used to calculate relative coverage
-<b>--coverage</b>:                   Target coverage for the subsampling
+<b>--coverage</b>:                   Target coverage for the subsampling, default: 100x
 <b>--unicycler_mode</b>:             Specify the mode used in Unicycler, default: normal
 <b>--min_contig_len</b>:             Minimum contig length in Unicycler, default: 500
 <b>--depth_filter</b>:               Depth filter used in Unicycler, default: 0.25
