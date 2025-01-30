@@ -8,6 +8,14 @@ The kraken2 database can be found here:
 
 `/cluster/projects/nn9305k/db_flatfiles/minikraken2_v2_8GB_201904_UPDATE`
 
+## Java
+Before running the pipeline, make sure to load Java with:
+
+```
+module load Java/17.0.4
+```
+
+
 
 ## Profiles
 I recommend to run the pipeline using the apptainer profile. Specify `-profile apptainer` in the run command to activate this.
