@@ -3,6 +3,9 @@ Subworkflows are smaller workflows that are optional to run with either of the a
 These can be run by specifying their specific parameter in the nextflow run.
 
 ## Ellipsis
+
+![](https://github.com/NorwegianVeterinaryInstitute/Assemblage/blob/main/img/ellipsis_logo.png)
+
 Ellipsis is a genome characterization workflow, focusing on resistance, virulence, plasmids, and annotation. 
 The workflow identifies which contigs are part of the chromosome, and which are likely to be plasmids. 
 Further, it will provide data per replicon identified, which makes it easy to see where in the genome a specific gene is located.
