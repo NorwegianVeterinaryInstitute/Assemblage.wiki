@@ -1,8 +1,7 @@
-# Subworkflows
 Subworkflows are smaller workflows that are optional to run with either of the assembly tracks in Assemblage.
 These can be run by specifying their specific parameter in the nextflow run.
 
-## Ellipsis
+# Ellipsis
 
 ![](https://github.com/NorwegianVeterinaryInstitute/Assemblage/blob/main/img/ellipsis_logo.png)
 
