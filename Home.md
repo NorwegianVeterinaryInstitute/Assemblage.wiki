@@ -1,7 +1,9 @@
 ![](https://github.com/NorwegianVeterinaryInstitute/Assemblage/blob/main/img/assemblage_logo.png)
 
+## Overview
 Assemblage is a nextflow pipeline for generating prokaryotic genome assemblies. The pipeline has three tracks depending on the users data availability: draft genome assembly, hybrid genome assembly, and long read genome assembly. The draft genome assembly utilize regular Illumina reads to generate draft assemblies, which is one of the most common assembly types. Further, the hybrid genome assembly track utilize Illumina and Nanopore reads to generate hybrid assemblies, maximising the use of both data types to gain optimal complete genomes. The third track, long read genome assembly, utilize the power of high-quality nanopore reads to generate long-read genome assemblies, with Illumina read correction. The draft- and hybrid genome assembly tracks use Unicycler or SPAdes as the assembler. However, the long-read genome assembly track utilize the workflow Ryan Wick has developed, [Autocycler](https://github.com/rrwick/Autocycler). Here, consensus assemblies are generated from several assemblies created by different assemblers, effectively eliminating assembler bias. In Assemblage, the autocycler workflow is packaged in a Nextflow framework, making it easy for users to utilize the power of autocycler to generate complete assemblies with minimal hassle. 
 
+## Wiki pages
 The following wiki pages are available:
 - [Input generation](https://github.com/NorwegianVeterinaryInstitute/Assemblage/wiki/Input-generation)
   - Documentation on how to generate the input samplesheet
