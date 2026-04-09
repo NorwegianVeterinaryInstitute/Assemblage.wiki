@@ -8,14 +8,17 @@ The kraken2 database can be found here:
 
 `/cluster/projects/nn9305k/db_flatfiles/minikraken2_v2_8GB_201904_UPDATE`
 
+The CheckM2 database can be found here:
+`/cluster/projects/nn9305k/db_flatfiles/checkm2_db_v.1.0.2/uniref100.KO.1.dmnd`
+
 ## Java
 Before running the pipeline, make sure to load Java with:
 
 ```
-module load Java/17.0.4
+module load Java/21.0.2
 ```
 
-
+Then, use Nextflow version >= 25.04.7 to run the pipeline.
 
 ## Profiles
 I recommend to run the pipeline using the apptainer profile. Specify `-profile apptainer` in the run command to activate this.
