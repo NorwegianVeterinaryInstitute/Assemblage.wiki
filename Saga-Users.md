@@ -9,6 +9,7 @@ The kraken2 database can be found here:
 `/cluster/projects/nn9305k/db_flatfiles/minikraken2_v2_8GB_201904_UPDATE`
 
 The CheckM2 database can be found here:
+
 `/cluster/projects/nn9305k/db_flatfiles/checkm2_db_v.1.0.2/uniref100.KO.1.dmnd`
 
 ## Java
